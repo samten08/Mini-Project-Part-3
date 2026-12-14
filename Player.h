@@ -16,7 +16,16 @@ public:
         col = 1;
     }
 
-    void move(char key, Room& room);   // body is at the bottom of Room.h
+    bool move(char key, Room& room);   // body is at the bottom of Room.h
+
+    void placeAt(int r, int c) {
+        row = r;
+        col = c;
+    }
+
+    bool hasItem(char id) {
+        return inventory.hasItem(id);
+    }
 };
 
 #endif
